@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.refcheck-cache/
+verify-references-output/
+results/
+report.md
+docx_data.json
+*.docx
+*.pdf
+.DS_Store
